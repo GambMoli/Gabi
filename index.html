@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Feliz Dia de la Mujer, mi amor</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="flowers-layer" aria-hidden="true"></div>
+
+  <main class="page">
+    <section class="card">
+      <h1>Para la mujer mas increible de mi vida</h1>
+
+      <p>
+        Mi princesa, quiero decirte lo gran mujer que eres:
+        fuerte, valiente, inteligente y llena de luz.
+      </p>
+      <p>
+        Feliz Dia de la Mujer. Te amo muchisimo mi princesa, y cada dia contigo me confirma
+        que eres lo mejor que me ha pasado.
+      </p>
+
+      <blockquote class="love-note">
+        Gracias por existir y por hacer mi vida mas bonita.
+      </blockquote>
+
+      <section class="photo-section">
+        <h2>Nuestra foto favorita</h2>
+        <p>Aqui sube una foto de los dos o tuya para completar el detalle.</p>
+
+        <button id="openPhotoBtn" class="upload-btn" type="button">Subir foto</button>
+        <input id="photoInput" type="file" accept="image/*">
+        <button id="downloadWallpaperBtn" class="download-btn" type="button">
+          Descargar fondo para telefono
+        </button>
+        <p class="download-help">Se guarda en PNG con tu foto incluida.</p>
+
+        <div class="photo-frame" id="photoFrame">
+          <img id="photoPreview" alt="Foto de nosotros dos" hidden>
+          <p id="photoPlaceholder">Aqui aparecera su foto juntos.</p>
+        </div>
+      </section>
+
+      <footer class="footer-text">Con todo mi amor, para ti.</footer>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
